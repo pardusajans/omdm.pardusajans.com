@@ -35,6 +35,10 @@ gerektirmeden doğrudan yayınlanır.
 
 ## Vercel
 
+- Proje: `omdm.pardusajans.com` (GitHub: `pardusajans/omdm.pardusajans.com` bağlı)
+- Prod: https://omdmpardusajanscom.vercel.app
+- Bağlı alan adı: `omdm.pardusajans.com` (DNS, Vercel'e yönlendirilmeli)
+
 ```bash
 vercel --prod
 ```
